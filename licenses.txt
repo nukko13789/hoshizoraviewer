@@ -274,13 +274,16 @@ CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。利用条件：htt
 変更点：明るさだけの画像にし、星と惑星の点を消し、赤経・赤緯の座標に変換して、背景を暗くしました。加工は計算によるもので、生成AIによる描き足しはありません。
 
 ==== 星のデータの元の資料 ====
-XHIP: An Extended Hipparcos Compilation; Anderson E., Francis C. (2012), Astronomy Letters 38, 331, CDS/VizieR V/137D
+星の位置・明るさ・色
 Credit: ESA — The Hipparcos and Tycho Catalogues; ESA (1997), ESA SP-1200。CC BY-NC 3.0 IGO（https://creativecommons.org/licenses/by-nc/3.0/igo/、非営利のみ。営利で使う場合はESAへの申請が必要）
+ESAのアーカイブ（https://www.cosmos.esa.int/web/hipparcos/catalogues が案内する ESASky Legacy TAP、hipparcos1.hip_main）から2026-12-31に取得し、固有運動で位置をJ2000.0に直して、小さな形式に変換しました。
+
+星の名前と符号
 HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index; Kostjuk (2002), CDS/VizieR IV/27A
 FK5-SAO-HD-Common Name Cross Index; Smith (1996), CDS/VizieR IV/22
 星座線：IAU / Sky & Telescope（Roger Sinnott, Rick Fienberg）、CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）、https://www.iau.org/ 。d3-celestial の作者が一部を変更したものを使っています。
 This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.
-d3-celestial（BSD-3-Clause）が変換したものを、さらに小さく変換しました。このアプリは無料で、広告も課金もありません。
+星の名前・符号・星座線は、d3-celestial（BSD-3-Clause）が変換したものを、さらに小さく変換しました。このアプリは無料で、広告も課金もありません。
 
 ==== 通信して取得するデータ ====
 気象庁ホームページ（https://www.jma.go.jp/） 公共データ利用規約（第1.0版）。天気予報、予報区の区分、天気図、気象衛星ひまわりの画像を加工して表示します。天気のマークはこのアプリで描いたものです。
