@@ -252,10 +252,10 @@ CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。利用条件：htt
 
 ==== 星のデータの元の資料 ====
 XHIP: An Extended Hipparcos Compilation; Anderson E., Francis C. (2012), VizieR V/137D
-The Hipparcos and Tycho Catalogues; ESA (1997), ESA SP-1200
+Credit: ESA — The Hipparcos and Tycho Catalogues; ESA (1997), ESA SP-1200。CC BY-NC 3.0 IGO（https://creativecommons.org/licenses/by-nc/3.0/igo/、非営利のみ。営利で使う場合はESAへの申請が必要）
 HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index; Kostjuk (2002), VizieR IV/27A
 FK5-SAO-HD-Common Name Cross Index; Smith (1996), VizieR IV/22
-IAU Constellation page
+星座線：IAU / Sky & Telescope（Roger Sinnott, Rick Fienberg）、CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）、https://www.iau.org/ 。d3-celestial の作者が一部を変更したものを使っています。
 This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.
 d3-celestial（BSD-3-Clause）が変換したものを、さらに小さく変換しました。このアプリは無料で、広告も課金もありません。
 
@@ -265,7 +265,9 @@ Weather data by Open-Meteo.com（https://open-meteo.com/） CC BY 4.0。非商�
 国土地理院（https://maps.gsi.go.jp/） 標高データ。
 CelesTrak（https://celestrak.org/） 人工衛星の軌道データ。2時間以上あけて取得します。
 
-流星群の数値：International Meteor Organization, Meteor Shower Calendar（https://www.imo.net/）。日付や放射点などの数値だけを使っています。
+流星群の数値
+Source: International Meteor Organization (IMO) – www.imo.net（https://www.imo.net/） IMO Meteor Shower Calendar 2027
+利用条件：https://www.imo.net/about/using-imo-data/ 。IMOがこのアプリを推奨しているわけではありません。
 
 ==== 海岸線 ====
 Made with Natural Earth（パブリックドメイン）。world-atlas 2.0.2 のファイルから作成。
