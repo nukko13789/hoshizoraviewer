@@ -239,6 +239,29 @@ SOFTWARE.
    END OF TERMS AND CONDITIONS
 
 
+==== Vite（読み込み用の短い補助コードだけが含まれます） ====
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 ==== OpenNGC ====
 OpenNGC by Mattia Verga, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 https://github.com/mattiaverga/OpenNGC
@@ -248,13 +271,13 @@ https://github.com/mattiaverga/OpenNGC
 ESO/S. Brunier
 "The Milky Way panorama"（eso0932a） https://www.eso.org/public/images/eso0932a/
 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。利用条件：https://www.eso.org/public/copyright/
-変更点：明るさだけの画像にし、星と惑星の点を消し、赤経・赤緯の座標に変換して、背景を暗くしました。
+変更点：明るさだけの画像にし、星と惑星の点を消し、赤経・赤緯の座標に変換して、背景を暗くしました。加工は計算によるもので、生成AIによる描き足しはありません。
 
 ==== 星のデータの元の資料 ====
-XHIP: An Extended Hipparcos Compilation; Anderson E., Francis C. (2012), VizieR V/137D
+XHIP: An Extended Hipparcos Compilation; Anderson E., Francis C. (2012), Astronomy Letters 38, 331, CDS/VizieR V/137D
 Credit: ESA — The Hipparcos and Tycho Catalogues; ESA (1997), ESA SP-1200。CC BY-NC 3.0 IGO（https://creativecommons.org/licenses/by-nc/3.0/igo/、非営利のみ。営利で使う場合はESAへの申請が必要）
-HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index; Kostjuk (2002), VizieR IV/27A
-FK5-SAO-HD-Common Name Cross Index; Smith (1996), VizieR IV/22
+HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index; Kostjuk (2002), CDS/VizieR IV/27A
+FK5-SAO-HD-Common Name Cross Index; Smith (1996), CDS/VizieR IV/22
 星座線：IAU / Sky & Telescope（Roger Sinnott, Rick Fienberg）、CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）、https://www.iau.org/ 。d3-celestial の作者が一部を変更したものを使っています。
 This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.
 d3-celestial（BSD-3-Clause）が変換したものを、さらに小さく変換しました。このアプリは無料で、広告も課金もありません。
