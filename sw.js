@@ -1,5 +1,5 @@
 // 本体とデータをすべて保存し、保存したものを先に返す。版とファイルの一覧はビルド時に入る
-const VERSION = '2d557370', CACHE = 'hoshizora-' + VERSION, FILES = ["./assets/areas-BKjvC0LJ.js","./assets/index-DaVpZvYG.css","./assets/index-Dcghom7c.js","./data/milkyway.png","./data/sky.json","./data/stars.bin","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./","./licenses.txt","./manifest.webmanifest"];
+const VERSION = 'a8ac149b', CACHE = 'hoshizora-' + VERSION, FILES = ["./assets/areas-BKjvC0LJ.js","./assets/index-DaVpZvYG.css","./assets/index-o_1mzxz0.js","./data/milkyway.png","./data/sky.json","./data/stars.bin","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./","./licenses.txt","./manifest.webmanifest"];
 const url = (f) => new URL(f, self.registration.scope).href;
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
